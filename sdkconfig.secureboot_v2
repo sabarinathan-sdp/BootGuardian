@@ -1,0 +1,5 @@
+# IRREVERSIBLE (burns eFuse). Chip revision v3.0 or newer. RSA-3072 key.
+CONFIG_ESP32_REV_MIN_3=y
+CONFIG_SECURE_BOOT=y
+CONFIG_SECURE_BOOT_V2_ENABLED=y
+CONFIG_SECURE_BOOT_SIGNING_KEY="secure_boot_signing_key.pem"

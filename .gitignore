@@ -1,0 +1,23 @@
+# --- SECRETS: never commit ---
+*.pem
+*.key
+secure_boot_signing_key*
+*.efuse
+*.hmac
+# --- ESP-IDF build output ---
+build/
+build_nvs/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+# --- Python / IDE / OS ---
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# public half of the config signing key is safe to commit
+!main/config_public_key.pem

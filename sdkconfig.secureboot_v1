@@ -1,0 +1,4 @@
+# IRREVERSIBLE (burns eFuse). For chips older than v3.0. ECDSA P-256 key.
+CONFIG_SECURE_BOOT=y
+CONFIG_SECURE_BOOT_V1_ENABLED=y
+CONFIG_SECURE_BOOT_SIGNING_KEY="secure_boot_signing_key.pem"

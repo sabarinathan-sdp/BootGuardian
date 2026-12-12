@@ -1,0 +1,11 @@
+{
+  "security_policy": {
+    "jtag_allowed": false,
+    "uart_download_mode_allowed": true
+  },
+  "sensor_whitelist": [
+    "onboard_temp",
+    "onboard_light"
+  ],
+  "network_endpoint": "mqtts://your-broker.local:8883"
+}
